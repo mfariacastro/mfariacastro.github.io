@@ -137,7 +137,9 @@ layout: page
 
 ## Book Chapters and Other Publications
 
-2. [The Krugman-Macedo Diagram Revisited](https://fariaecastro.net/files/KM_revisited.pdf)
+{: reversed="reversed"}
+
+1. [The Krugman-Macedo Diagram Revisited](https://fariaecastro.net/files/KM_revisited.pdf)
     - <strong><em>Economic Globalization & Governance: Essays in Honor of Jorge Braga de Macedo</em></strong>, 2021
     - with Miguel Lebre de Freitas
 
