@@ -36,7 +36,7 @@ layout: page
 
 ## Working Papers
 
-27. [Monetary Policy during Structural Transformation](https://mfariacastro.github.io/files/FO_Dec26.pdf), December 2026
+27. [Monetary Policy during Technological Transformation](https://mfariacastro.github.io/files/FO_Dec26.pdf), December 2026
    - with Serdar Ozkan
 
 26. [The Erosion of Public Capital in Portugal](https://mfariacastro.github.io/files/PublicCapitalPT_Aug26_v3.pdf), August 2026
