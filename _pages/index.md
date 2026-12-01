@@ -39,6 +39,9 @@ layout: page
 1. [The Erosion of Public Capital in Portugal](https:/mfariacastro.github.io/files/PublicCapitalPT_Aug26_v3.pdf), August 2026
    - *mentioned in the [2027 Portuguese Government Budget Report](https://www.oe.gov.pt/media/nqjhjumt/relatorio-oe27.pdf)*
 
+1. [The Erosion of Public Capital in Portugal](https:/mfariacastro.github.io/files/PublicCapitalPT_Aug26_v3.pdf), August 2026
+   - *mentioned in the [2027 Portuguese Government Budget Report](https://www.oe.gov.pt/media/nqjhjumt/relatorio-oe27.pdf)*
+
 2. [Stabilization vs. Growth](https:/mfariacastro.github.io/files/FPS_July2026.pdf), July 2026
    - with Pascal Paul and Juan M. Sánchez
 
@@ -128,18 +131,17 @@ layout: page
     - with Matteo Crosignani and Luis Fonseca
     - *mentioned in a [speech](https://www.bundesbank.de/Redaktion/EN/Reden/2015/2015_12_10_weidmann.html) by the President of the Deutsche Bundesbank*
 
-24. [Mapping a country's competitive position: a real exchange rate approach](http://www.emeraldinsight.com/doi/abs/10.1108/10867371111141981)
+3. [Mapping a country's competitive position: a real exchange rate approach](http://www.emeraldinsight.com/doi/abs/10.1108/10867371111141981)
     - <strong><em>Studies in Economics and Finance</em></strong>, Vol. 28, 2011
     - with Joao Zambujal-Oliveira
 
 ## Book Chapters and Other Publications
 
-{:start="25"}
-25. [The Krugman-Macedo Diagram Revisited](https://fariaecastro.net/files/KM_revisited.pdf)
+2. [The Krugman-Macedo Diagram Revisited](https://fariaecastro.net/files/KM_revisited.pdf)
     - <strong><em>Economic Globalization & Governance: Essays in Honor of Jorge Braga de Macedo</em></strong>, 2021
     - with Miguel Lebre de Freitas
 
-26. [Introduction for the special issue on the Gerzensee Conference](https://www.sciencedirect.com/science/article/pii/S0165188920300397)
+1. [Introduction for the special issue on the Gerzensee Conference](https://www.sciencedirect.com/science/article/pii/S0165188920300397)
     - <strong><em>Journal of Economic Dynamics & Control</em></strong>, 2020
     - special issue jointly edited with Bill Dupor
 
